@@ -1,0 +1,17 @@
+[workspace]
+members = [
+    "crates/crux_ast",
+    "crates/crux_parser",
+    "crates/crux_cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+chumsky = "0.9.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.4", features = ["derive"] }

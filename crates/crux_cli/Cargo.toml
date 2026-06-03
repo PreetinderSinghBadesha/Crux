@@ -1,0 +1,10 @@
+[package]
+name = "crux_cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+crux_ast = { path = "../crux_ast" }
+crux_parser = { path = "../crux_parser" }
+clap.workspace = true
+serde_json.workspace = true

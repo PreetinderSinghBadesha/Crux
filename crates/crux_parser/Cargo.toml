@@ -1,0 +1,8 @@
+[package]
+name = "crux_parser"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+crux_ast = { path = "../crux_ast" }
+chumsky.workspace = true
